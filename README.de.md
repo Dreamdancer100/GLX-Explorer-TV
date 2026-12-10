@@ -128,6 +128,21 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX Explorer TV gehört zu diesen GLX Programmgruppen:
+
+**Android TV** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-android-tv&type=repositories)
+- [GLX Media Android TV](https://github.com/Dreamdancer100/GLX-Media-Android-TV) – Android-TV- und Google-TV-App für den GLX Media Server
+- [GLX Media TV One](https://github.com/Dreamdancer100/GLX-Media-TV-One) – eigenständige Mediathek für Android TV, ganz ohne Server
+- [GLX Remote Android TV](https://github.com/Dreamdancer100/GLX-Remote-Android-TV) – kostenlose Fernhilfe für Android TV und Google TV
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. Alle Rechte vorbehalten.  

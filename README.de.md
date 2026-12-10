@@ -109,6 +109,119 @@ Teste 14 Tage lang alles ohne Einschränkung. Danach schaltest du GLX Explorer T
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+### 🏠 Startseite
+
+| Bereich | Kacheln |
+|---|---|
+| 💾 **Speicher** | interner Speicher, USB-Sticks, externe Festplatten und Speicherkarten, jeweils mit freiem Platz |
+| 📂 **Kategorien** | Downloads, Bilder, Videos, Musik, Dokumente, APK-Dateien, Neue Dateien (letzte 7 Tage) |
+| ⭐ **Favoriten** | jeder Lieblingsordner als eigene Kachel, auch Netzwerkordner |
+| 🧰 **Werkzeuge** | Netzwerk, Zugriff vom PC, Apps, Speicheranalyse, Papierkorb |
+
+Die Seitenleiste stellst du selbst zusammen: Einträge ein- und ausblenden und mit ▲ ▼ sortieren. Jeder Ordner lässt sich als Startordner festlegen.
+
+### 🌐 Netzwerk: 7 Verbindungsarten
+
+| Art | Standard-Port | Für |
+|---|---|---|
+| 🗄️ **SMB** | 445 | Windows-Freigaben und NAS, SMB 2 und 3, auf Wunsch SMB 1 für sehr alte NAS |
+| 📡 **FTP** | 21 | FTP-Server |
+| 🔐 **FTPS** | 21 | FTP mit Verschlüsselung |
+| 🔑 **SFTP** | 22 | Linux-Server, Raspberry Pi, NAS per SSH |
+| 🌍 **WebDAV** | 80 | WebDAV mit http |
+| 🔒 **WebDAV (https)** | 443 | WebDAV mit https |
+| ☁️ **Nextcloud** | 443 | eigene Nextcloud mit Adresse, Benutzer und Passwort |
+
+- 🔎 **Heimnetz durchsuchen** findet PCs, NAS und Server von selbst.
+- 🎬 **Direkt vom NAS abspielen:** Videos und Musik laufen mit Spulen, ohne vorher alles zu kopieren. Bilder und Texte öffnen sofort.
+- 🔁 **Kopieren und Verschieben** zwischen Fernseher, USB-Stick und Netzwerk in alle Richtungen.
+- 🧩 **Für andere Apps:** GLX Explorer TV gibt Dateien von Netzwerk-Orten auch an andere Apps weiter und dient als Dateiauswahl zum Öffnen und Speichern.
+
+### 📁 Dateien bearbeiten
+
+- ✂️ Kopieren, Ausschneiden, Einfügen, Umbenennen, Löschen, neuer Ordner, neue Textdatei
+- ☑️ **Mehrere Dateien:** Checkbox vor jeder Datei, „Markieren“ und „Alle“, Aktionen für alle markierten
+- ✋ **Aufnehmen und Ablegen:** Ziehen und Ablegen für die Fernbedienung
+- ⚖️ **Gibt es die Datei schon?** Überschreiben, überspringen oder beide behalten
+- 🗑️ **Papierkorb** auf jedem Speicher (versteckter Ordner `.GLX-Papierkorb`), wiederherstellen, endgültig löschen, leeren
+- 🗜️ **ZIP** packen und entpacken direkt am Fernseher
+- 🔍 **Suche** nach Name oder Teil des Namens
+- ↕️ **Sortierung** nach Name, Datum, Größe oder Typ, auf- oder absteigend
+- 👁️ **Ansicht:** Details, große Vorschau oder extragroße Vorschau mit Vorschaubildern für Bilder und Videos, versteckte Dateien auf Wunsch
+
+### 🔗 Teilen und Zugriff vom PC
+
+- 📤 **Teilen** gibt die Datei an eine andere App.
+- 🔗 **Link teilen** erzeugt einen Download-Link, auch für Dateien vom NAS. Gültig 1 Stunde, 24 Stunden oder 7 Tage, wahlweise mit Passwort. Jeder im Heimnetz lädt die Datei damit im Browser herunter, zum Beispiel im GLX Browser, Chrome, Edge, Firefox oder Safari.
+- 💻 **Zugriff vom PC:** Der Fernseher zeigt eine Adresse und ein Passwort. Am Laptop öffnest du die Adresse im Browser (zum Beispiel im GLX Browser, Chrome, Edge, Firefox oder Safari), siehst die Dateien des Fernsehers, legst Ordner an, löschst und lädst Dateien per Ziehen und Ablegen hoch.
+
+### ▶️ GLX Player, Bilder und Texte
+
+| Funktion | Was drin ist |
+|---|---|
+| 🎞️ **Abspielmotor** | libVLC für praktisch jedes Format, Ton auch über Bluetooth |
+| 🔊 **Tonspur und Untertitel** | im Player-Menü wählbar |
+| 🔈 **Ausgabe** | Gerät, Lautsprecher oder Bluetooth |
+| 📍 **Marker** | setzen, anspringen, löschen, lange Filme merken sich die Stelle |
+| 🔁 **Wiedergabe** | Zufall, Liste wiederholen, vorherige und nächste Datei mit ▲ ▼ oder Kanal +/− |
+| ⏩ **Spulen** | ◀ ▶, gedrückt halten spult schneller |
+| ↪️ **Andere App** | Datei auf Wunsch an einen anderen Player geben |
+
+- 🖼️ **Bildbetrachter** mit Blättern per Steuerkreuz und **Diaschau** (2 bis 20 Sekunden je Bild), für ganze Ordner auch „Diaschau“ und „Musik abspielen“.
+- 📝 **Texte** lesen und bearbeiten.
+- 📦 **APK-Dateien** zeigen das echte App-Symbol mit Name und Version und lassen sich mit einem Klick installieren.
+
+### 📦 Apps und Speicheranalyse
+
+- 📱 **Apps:** installierte Apps starten, deinstallieren oder als APK sichern (nach `Downloads/GLX-Explorer-APKs`).
+- 📊 **Speicheranalyse:** größte Ordner und Dateien oben, größte Dateien ab 20 MB, alle Apps nach Größe (App, Daten und Cache).
+- 🔄 **Fernseher neu starten** direkt aus der App, über Netzwerk-Debugging des eigenen Geräts.
+
+### 🎨 Aussehen und Bedienung
+
+<details>
+<summary>12 Designs und 14 Icon-Sets</summary>
+
+| 12 Designs | 14 Icon-Sets |
+|---|---|
+| GLX Neon · Dunkel · Hell · Schwarz · Ozean · Wald · Abendrot · Rubin · Sand · Lavendel · Silbermuschel · Hoher Kontrast | GLX Glas · Fluent 3D · Fluent Flach · Flat Color · Material · Phosphor Duo · Tabler Linie · Neon · Metall · Bunt · 3D Ton · 3D Farbe · 3D Verlauf · 3D Premium |
+
+Die Icon-Sets gelten für Dateien, Videos, Musik, Ordner, Seitenleiste, Buttons und Menüs. Material, Phosphor, Tabler, Neon und Metall nehmen die Farbe des Designs.
+
+</details>
+
+| Einstellung | Auswahl |
+|---|---|
+| 🔎 **Größe** | 60 bis 130 % in 5-%-Schritten |
+| 🖼️ **Bildschirmrand** | einstellbar, falls der Fernseher etwas abschneidet |
+| ✨ **Lichteffekt** | an oder aus |
+| 🌍 **Sprache** | Automatisch, Deutsch, Englisch |
+| ⌨️ **Tastatur** | GLX-Tastatur oder Tastatur des Geräts |
+| ▶️ **Player** | GLX Player oder App des Geräts |
+| 🌙 **Bildschirmschoner** | nach Minuten ohne Taste (0 = aus), mit eigenem Schoner-Video |
+| 🗑️ **Papierkorb, Löschen nachfragen, versteckte Dateien** | jeweils an oder aus |
+
+- 🎮 **Fernbedienung:** Steuerkreuz bewegt, links am Rand öffnet die Seitenleiste, OK öffnet, OK lang oder Menütaste zeigt alle Aktionen, Zurück geht eine Ebene höher, Kanal +/− oder Bild auf/ab blättert eine Seite.
+- 👆 **Touch und Maus** funktionieren genauso: tippen, lange tippen, wischen.
+
+### 🔗 Zusammenspiel mit GLX Media
+
+GLX Player, GLX-Tastatur, Bildschirmschoner und der SMB-Zugriff aufs NAS stammen aus GLX Explorer TV und stecken auch in [GLX Media Android TV](https://github.com/Dreamdancer100/GLX-Media-Android-TV) und [GLX Media TV One](https://github.com/Dreamdancer100/GLX-Media-TV-One). Bedienung und Aussehen sind dadurch in allen GLX Apps am Fernseher gleich.
+
+### 🔑 Test und Lizenz
+
+- 🧪 14 Tage alles ohne Einschränkung testen.
+- 🔓 Danach schaltet ein Lizenzschlüssel alles frei. Ohne Lizenz sind nur Netzwerk, GLX Cloud und Netzwerk-Verknüpfungen gesperrt. Interner Speicher und USB-Sticks funktionieren immer, dauerhaft kostenlos.
+- 🛒 In der Google-Play-Fassung: Vollversion kaufen und Kauf wiederherstellen.
+- ⬇️ Updates meldet die App direkt am Fernseher, deine Einstellungen bleiben erhalten.
+- ☁️ GLX Cloud sowie 7z und RAR sind geplant.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Android TV oder Google TV
